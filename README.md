@@ -1,16 +1,16 @@
-## Hi there 👋
 
-<!--
-**Kornieks/Kornieks** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Hey there, my name is Kseniia.**   👋
 
-Here are some ideas to get you started:
+I am a business-minded Data Analyst. I have a Bachelor's degree in Marketing. And right now I am pursuing a Master's degree in Business Analytics and Project Management.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My ultimate goal is to create meaningful change through data analysis.
+
+ 🛠️ **Skills** 
+ 
+SQL | Python | Excel | Tableau | Power BI
+
+
+🌐 **Connect with me**
+
+🔗 LinkedIn: [Kseniia Kornienko](https://www.linkedin.com/in/kseniia-kornienko-1a58a73b4)  
+📧 Email: ks.kornie@gmail.com
